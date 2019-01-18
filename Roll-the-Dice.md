@@ -1,4 +1,4 @@
-###  :file_folder: Folder: Python :page_facing_up: File: Roll the Dice.py
+###  :file_folder: Folder: Python                                  :page_facing_up: File: Roll the Dice.py
 Titled "Hello Python", this is the first python program that actually does something. It's simply a random number generator that gives digits between 1-6
 
 **It starts by importing a library that allows it to generate that random numbers**
