@@ -11,4 +11,15 @@ if input() == "x":
 	print(z)
 ```
 
-See the full program [here](https://github.com/AhmedAl-Doori/Engineering4_Notebook/blob/master/Python/Roll%20the%20Dice.py)
+Add a while loop to repeat the process and you have a full program!
+```python
+import random
+l = True
+while True:
+    print("To Roll the Dice, Press x")
+    if input() == "x":
+        z = random.randrange(1,7,1)
+        print(z)
+    else:
+        break
+```
