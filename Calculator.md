@@ -46,9 +46,17 @@ while True:
     print(" ")
 ```
 ### Method 2: One Function and Nested Ifs
-instead of doing everything in the print, it's easier to define a separate function that does all the work then just call it. In this case, myFunction takes three arguments: x (the first number), y (second number), and z(an integer). The integer is used to tell which operation to do.
+instead of doing everything in the print, it's easier to define a separate function that does all the work then just call it. 
 ```python
-def myFunction(x,y,z):
+def calculate(a,b,operation):
+   if operation =="+":
+        return a + b
+   elif operation == "-":
+        return a - b
+```
+In this case, myFunction takes three arguments: x (the first number), y (second number), and z(an integer); Which is used to specify the operation.
+```python
+    def myFunction(x,y,z):
         if(z==1):
             return x+y
         elif(z==2):
