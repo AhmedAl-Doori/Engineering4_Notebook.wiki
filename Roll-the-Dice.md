@@ -1,5 +1,5 @@
 ###  :file_folder: Folder: Python  :arrow_right:   :page_facing_up: File: Roll the Dice.py
-Titled "Hello Python" on the class assignments, this is the first python program that actually does something instead of printing strings on a screen. It's simply a random number generator that outputs digits between 1-6
+Titled "Hello Python" on the class assignments, this is the first python program that involves some logic instead of printing a string on a screen. It's simply a random number generator that outputs digits between 1-6
 
 **I started by importing a library that allows random number generation**
 ```python
