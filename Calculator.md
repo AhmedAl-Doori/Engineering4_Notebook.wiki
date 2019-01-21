@@ -121,5 +121,5 @@ myProduct(a,b)
 myQuotient(a,b)
 ```
 Here's the code inside the IDE with output below
-![](https://github.com/AhmedAl-Doori/Engineering4_Notebook/blob/master/Documentation/02_Calculator.PNG|750*750)
+![](https://github.com/AhmedAl-Doori/Engineering4_Notebook/blob/master/Documentation/02_Calculator.PNG)
 ### Extra: User Controlled
