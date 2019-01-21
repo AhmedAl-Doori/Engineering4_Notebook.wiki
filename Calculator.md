@@ -1,6 +1,6 @@
-> Pure mathematics is, in its way, the poetry of logical ideas. - Einstein
 ## :file_folder: Folder(s): Python    
 ## :page_facing_up: File(s): [02_Calculator.py](https://github.com/AhmedAl-Doori/Engineering4_Notebook/blob/master/Python/02_Calculator.py), and [02.1_Calculator.py](https://github.com/AhmedAl-Doori/Engineering4_Notebook/blob/master/Python/02.1_Calculator.py)
+> Pure mathematics is, in its way, the poetry of logical ideas. - Einstein
 Every student learning a programming language has been asked, at some point, to write a program that does operations with numbers. It's a very useful practice that can be done in different ways.
 Python follows order of operations and calculates numbers based on the type of the variables given. 
 ```python
