@@ -102,7 +102,7 @@ def addition(x,y):
 def multiplication(x,y):
     return x*y
 ```
-full program:
+the full program will be easier because all the printing is happening inside the functions:
 ```python
 def mySum(x,y):
     print("a + b = {0}".format(x+y))
