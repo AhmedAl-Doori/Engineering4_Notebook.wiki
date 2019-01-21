@@ -94,3 +94,29 @@ while True:
     print("a % b = {0}".format(myFunction(a,b,5)))
     print(" ")
 ```
+### Method 3: Separate Functions 
+have each operation as a function and call them all 
+```python
+def addition(x,y):
+    return x+y
+def multiplication(x,y):
+    return x*y
+```
+full program:
+```python
+def mySum(x,y):
+    print("a + b = {0}".format(x+y))
+def myDifference(x,y):
+    print("a - b = {0}".format(x-y))
+def myProduct(x,y):
+    print("a * b = {0}".format(x*y))
+def myQuotient(x,y):
+    print("a / b = {0}".format(x/y))
+
+a = float(input("Enter the first number... a = "))
+b = float(input("Enter the second number... b = "))
+mySum(a,b)
+myDifference(a,b)
+myProduct(a,b)
+myQuotient(a,b)
+```
