@@ -1,17 +1,18 @@
 > Pure mathematics is, in its way, the poetry of logical ideas. - Einstein
-###  :file_folder: Folder: Python  :arrow_right:   :page_facing_up: File: 02_Calculator.py,and 02.1_Calculator.py
+##  :file_folder: Folder: Python  :arrow_right:   :page_facing_up: File: 02_Calculator.py,and 02.1_Calculator.py
 Every student learning a programming language has been asked, at some point, to write something that does operations. It's a very useful practice that can be done in different ways.
 Python follows order of operations and calculates numbers based on the type of the variables given. 
 ```python
 float a
 float b
 a / b #gives more accurate value than below
+
 int c 
 int d 
 c / d
 ```
 **With this in mind, here are the different ways a calculator can be coded:**
-#### Method 1: Print Operations
+### Method 1: Print Operations
 Takes the variable values from the user and prints out the results of the different operations
 
 ```python
