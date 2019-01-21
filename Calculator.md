@@ -1,7 +1,7 @@
 > Pure mathematics is, in its way, the poetry of logical ideas. - Einstein
 ## :file_folder: Folder(s): Python    
-## :page_facing_up: File(s): 02_Calculator.py, and 02.1_Calculator.py
-Every student learning a programming language has been asked, at some point, to write something that does operations. It's a very useful practice that can be done in different ways.
+## :page_facing_up: File(s): [02_Calculator.py](https://github.com/AhmedAl-Doori/Engineering4_Notebook/blob/master/Python/02_Calculator.py), and [02.1_Calculator.py](https://github.com/AhmedAl-Doori/Engineering4_Notebook/blob/master/Python/02.1_Calculator.py)
+Every student learning a programming language has been asked, at some point, to write a program that does operations with numbers. It's a very useful practice that can be done in different ways.
 Python follows order of operations and calculates numbers based on the type of the variables given. 
 ```python
 float a
@@ -32,7 +32,7 @@ The calculator takes data from the user so input() will be useful. However, it n
 a = float(input("Enter first number "))
 b = float(input("Enter second number "))
 ```
-This is the [full program](https://github.com/AhmedAl-Doori/Engineering4_Notebook/blob/master/Python/02_Calculator.py)
+This is the full program
 ```python
 #02_Calculator.py
 while True:
@@ -45,3 +45,18 @@ while True:
     print("a % b = {m}".format(m=a%b))
     print(" ")
 
+### Method 2: One Function and Nested Ifs
+instead of doing everything in the print, it's easier to define a separate function that does all the work then just call it. In this case, myFunction takes three arguments: x (the first number), y (second number), and z(an integer). The integer is used to tell which operation to do.
+```python
+def myFunction(x,y,z):
+        if(z==1):
+            return x+y
+        elif(z==2):
+            return x-y
+        elif(z==3):
+            return x*y
+        elif(z==4):
+            return x/y
+        elif(z==5):
+            return x%y
+```
