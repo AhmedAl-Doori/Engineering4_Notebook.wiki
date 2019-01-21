@@ -44,7 +44,7 @@ while True:
     print("a / b = {q}".format(q=a/b))
     print("a % b = {m}".format(m=a%b))
     print(" ")
-
+```
 ### Method 2: One Function and Nested Ifs
 instead of doing everything in the print, it's easier to define a separate function that does all the work then just call it. In this case, myFunction takes three arguments: x (the first number), y (second number), and z(an integer). The integer is used to tell which operation to do.
 ```python
