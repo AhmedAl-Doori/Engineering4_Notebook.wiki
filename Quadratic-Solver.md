@@ -7,7 +7,7 @@ It uses the discriminant, which helps determine the number of solutions availabl
 
 **Quadratic Formula**: ![](https://latex.codecogs.com/gif.latex?%5Cfrac%7B-b%5Cpm%20%5Csqrt%7Bb%5E%7B2%7D%20-4ac%7D%7D%7B2a%7D)
 
-### The program
+### The Solver
 The best way to code this equation solver is to structure its framework around the value of the discriminant. When that is taken care of, the rest is just writing mathematical expressions right from the formulas.
 ```python
 if d < 0:
