@@ -57,6 +57,7 @@ while True:
             quit()
 ```
 ### Full Program
+```python
 import pygame
 from random import randint
 pygame.init()
